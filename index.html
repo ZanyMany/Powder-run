@@ -59,11 +59,13 @@ canvas{display:block;position:fixed;inset:0;width:100%;height:100%;touch-action:
 .best{margin-top:10px;font-size:14px;color:#4a6683}
 .newbest{color:#c78a00;font-weight:800}
 @media (max-height:520px){.card{width:min(640px,100%);padding:14px 18px 12px}.card h1{font-size:34px}.how{grid-template-columns:1fr 1fr}.stats{grid-template-columns:repeat(4,1fr)}.stats .wide{grid-column:1/-1}.btn{min-height:46px;margin-top:10px}}
+#ver{position:fixed;left:calc(env(safe-area-inset-left) + 10px);bottom:calc(env(safe-area-inset-bottom) + 8px);font-size:13px;font-weight:800;color:#fff;background:rgba(23,50,77,.55);padding:2px 10px;border-radius:999px;pointer-events:none;z-index:5}
 @media (prefers-reduced-motion:reduce){.toast{animation-duration:.01s}.mult.bump{animation:none}}
 </style>
 </head>
 <body>
 <canvas id="c"></canvas>
+<div id="ver">v0.3</div>
 
 <div class="hud" id="hud">
   <div><div class="score" id="score">0</div><div class="mult" id="mult">x1</div></div>
